@@ -1,0 +1,112 @@
+{
+  "maps": [
+    7,
+    8,
+    16,
+    17,
+    31,
+    32,
+    46,
+    47
+  ],
+  "scenarios": [
+    "nominal",
+    "tight",
+    "large"
+  ],
+  "seeds": [
+    2601,
+    2602,
+    2603,
+    2604,
+    2605,
+    2606,
+    2607,
+    2608,
+    2609,
+    2610
+  ],
+  "seconds": 30,
+  "checkpoints": [
+    1,
+    3,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "E1": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7"
+  ],
+  "E2": [
+    "M7",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+  ],
+  "alias": {
+    "A0": "M7"
+  },
+  "methods": {
+    "M1": "NSGA-II SBX/PM",
+    "M2": "MOEA/D",
+    "M3": "NSGA-II Route + LS",
+    "M4": "PX-EA (SAR adaptation)",
+    "M5": "HALNS (SAR adaptation)",
+    "M6": "Reactive GRASP (SAR adaptation)",
+    "M7": "FC-NSGA-II (A0, Directed Component Crossover, Patch Mutation, Front-guided Selection)",
+    "A1": "Patch crossover instead of components",
+    "A2": "P-bin instead of front guidance",
+    "A3": "Route move instead of patch mutation",
+    "A4": "Mutation only",
+    "A5": "Undirected Component Crossover instead of directed"
+  },
+  "settings": {
+    "population": 100,
+    "max_evaluations": 1000000,
+    "hv_reference": [
+      1.1,
+      1.1
+    ],
+    "exploit_probability": 0.8,
+    "patch": {
+      "max_cells": 6,
+      "max_routes": 2,
+      "max_changes": 4,
+      "window_cells": 2,
+      "second_route_probability": 0.5,
+      "front_bins": 20
+    },
+    "components": {
+      "proposal_seconds": 0.1,
+      "random_masks": 128
+    },
+    "sbx_eta": 15,
+    "mutation_eta": 20,
+    "neighbors": 20,
+    "neighbor_mating": 0.9,
+    "grasp": {
+      "alphas": [
+        0.0,
+        0.05,
+        0.1,
+        0.2,
+        0.4
+      ],
+      "update_every": 10,
+      "exploration": 0.1,
+      "nearby": 12,
+      "energy_levels": 20
+    }
+  }
+}

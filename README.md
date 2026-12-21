@@ -1,5 +1,7 @@
 # Multi-UAV SAR: baseline và cơ chế tối ưu
 
+**[FC-NSGA-II · bản final](fc_nsga2/README.md)** — [Mã nguồn và 24 bộ đầu vào](fc_nsga2/) cho E1 và E2. Chạy `python tables.py` trong thư mục `fc_nsga2` để tái lập các bảng thực nghiệm. [Tải bản final](https://github.com/HuuKhanh19/UAV-SAR/archive/refs/tags/final.zip).
+
 Baseline cho [bài toán](docs/baitoan.md): tối đa xác suất phát hiện một nạn nhân đứng yên **với điều kiện nạn nhân nằm trong miền nhiệm vụ**, tối thiểu năng lượng toàn kế hoạch; mỗi ô quan sát tối đa một lần, mọi UAV về căn cứ trong deadline và ngân sách pin. Tổng xác suất các ô trong miền bằng 1 (`condition_on_crop`).
 
 **`q_kj` bắt buộc được đo bằng detector chạy trên POP.** Không có chế độ thay bằng số ngẫu nhiên, confidence hay mAP. Các lựa chọn còn mở trong bài toán được ghi rõ trong [giao thức pilot](docs/baseline-protocol.md) và [cấu hình](configs/pilot.json).
