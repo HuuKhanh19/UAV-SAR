@@ -1,13 +1,13 @@
 # FC-NSGA-II cho tìm kiếm cứu nạn đa UAV
 
-Bản **final** cung cấp 24 bộ đầu vào, mã chạy E1 và E2, các tập Pareto tham chiếu và số đo để lập lại bảng của báo cáo. Mỗi cá thể lưu một danh sách ô có thứ tự cho mỗi UAV. Ba thành phần của FC-NSGA-II là Directed Component Crossover (DCC), Front-guided Selection (FGS) và Patch Mutation (PM).
+Thư mục này cung cấp 24 bộ đầu vào, mã chạy E1 và E2, các tập Pareto tham chiếu và số đo để lập lại bảng của báo cáo. Mỗi cá thể lưu một danh sách ô có thứ tự cho mỗi UAV. Ba thành phần của FC-NSGA-II là Directed Component Crossover (DCC), Front-guided Selection (FGS) và Patch Mutation (PM).
 
 ## Cài đặt
 
 Dùng CPython 3.13 từ thư mục chứa kho mã. Trên Windows, kích hoạt môi trường bằng `.venv\Scripts\Activate.ps1`. Trên Linux hoặc macOS dùng `source .venv/bin/activate`.
 
 ```sh
-git clone --branch final --depth 1 https://github.com/HuuKhanh19/UAV-SAR.git
+git clone --depth 1 https://github.com/HuuKhanh19/UAV-SAR.git
 cd UAV-SAR/fc_nsga2
 python -m venv .venv
 ```
